@@ -1,3 +1,8 @@
+stylesheet.rel = 'stylesheet';
+stylesheet.href = 'style.css';
+
+document.head.appendChild(stylesheet);
+
 const http = require("http");
 
 const PORT = process.env.PORT || 3000;
