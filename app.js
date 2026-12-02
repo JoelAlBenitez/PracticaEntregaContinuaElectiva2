@@ -1,1 +1,18 @@
-Console.log("Hello, World!");
+const http = require("http");
+
+const PORT = process.env.PORT || 3000;
+
+const server = http.createServer((req, res) => {
+    res.writeHead(200, {
+        "Content-Type": "text/html; charset=utf-8"
+    });
+
+    res.end(`
+        <h1>Hola Mundo!</h1>
+        <p>Mi primera aplicacion desplegada con Docker y CI/CD.</p>
+    `);
+});
+
+server.listen(PORT, "0.0.0.0", () => {
+    console.log(`Servidor ejecutandose en el puerto ${PORT}`);
+});
