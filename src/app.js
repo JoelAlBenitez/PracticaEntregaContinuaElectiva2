@@ -8,9 +8,11 @@ const server = http.createServer((req, res) => {
     });
 
     res.end(`
-        <h1>Hola Mundo!</h1>
-        <p>Mi primera aplicacion desplegada con Docker y CI/CD.</p>
-        <span>Mi nombre es: <strong>${process.env.NAME || "Desconocido"}</strong></span>
+        <div class="container">
+            <h1>Hola Mundo!</h1>
+            <p>Mi primera aplicacion desplegada con Docker y CI/CD.</p>
+            <span>Mi nombre es: <strong>${process.env.NAME || "Joel Benitez"}</strong></span>
+        </div>
     `);
 });
 
